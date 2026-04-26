@@ -48,6 +48,11 @@ uv venv && uv pip install -r requirements.txt
 
 ## Model Config
 
-- 模型：`deepseek-v4-pro`
-- Base URL：`https://api.deepseek.com`
-- API Key：环境变量 `DEEPSEEK_API_KEY` 或代码内默认值
+`agent/core.py` 中的 `MODEL_CONFIGS` 字典管理多模型，通过 `WeekendAgent(model_name=)` 切换：
+
+| 名称 | 模型 ID | 平台 |
+|---|---|---|
+| `deepseek` | deepseek-v4-pro | api.deepseek.com |
+| `qwen` | Qwen/Qwen3-30B-A3B-Thinking-2507 | api.siliconflow.cn |
+
+新增模型只需在 `MODEL_CONFIGS` 中加一条配置即可。
