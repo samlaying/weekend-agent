@@ -1,8 +1,5 @@
-import os
 import streamlit as st
-from agent.core import WeekendAgent
-
-API_KEY = os.environ.get("DEEPSEEK_API_KEY", "sk-935f9203981c4ccea0cdb58c4f0b5d86")
+from agent.core import WeekendAgent, MODEL_CONFIGS
 
 st.set_page_config(page_title="周末活动规划助手", page_icon="🗓️", layout="wide")
 
@@ -11,6 +8,9 @@ st.caption("告诉我你的需求，我帮你把下午安排得明明白白")
 
 # 侧边栏配置
 with st.sidebar:
+    model_name = st.selectbox("选择模型", options=list(MODEL_CONFIGS.keys()), index=0)
+    st.markdown(f"当前模型: `{MODEL_CONFIGS[model_name]['model']}`")
+    st.divider()
     st.markdown("### 快速模板")
     if st.button("朋友聚会"):
         st.session_state["preset"] = "和3个朋友下午出去玩，4个人2男2女，预算每人200，想玩桌游然后吃火锅"
@@ -54,7 +54,7 @@ if user_input:
                 steps_log.append(f"✅ 返回结果（已获取）")
                 steps_area.markdown("\n".join(f"- {s}" for s in steps_log))
 
-        agent = WeekendAgent(api_key=API_KEY)
+        agent = WeekendAgent(model_name=model_name)
         result = agent.run(user_input, on_progress=on_progress)
 
         status_area.empty()

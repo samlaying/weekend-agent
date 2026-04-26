@@ -1,16 +1,19 @@
-import os
-from agent.core import WeekendAgent
-
-API_KEY = os.environ.get("DEEPSEEK_API_KEY", "sk-935f9203981c4ccea0cdb58c4f0b5d86")
+from agent.core import WeekendAgent, MODEL_CONFIGS
 
 def main():
-    agent = WeekendAgent(api_key=API_KEY)
-
     print("=" * 50)
     print("  周末活动规划助手")
-    print("  输入你的需求，我来帮你安排！")
+    print("  可用模型:", ", ".join(MODEL_CONFIGS.keys()))
     print("  输入 quit 退出")
     print("=" * 50)
+
+    model_name = input("\n选择模型 (直接回车默认 deepseek): ").strip().lower()
+    if not model_name:
+        model_name = "deepseek"
+
+    agent = WeekendAgent(model_name=model_name)
+
+    print(f"\n已切换到模型: {agent.model}\n")
 
     while True:
         user_input = input("\n你说: ").strip()

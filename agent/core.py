@@ -4,10 +4,32 @@ from tools import TOOL_MAP
 from tools.registry import TOOLS_SCHEMA
 from .prompts import SYSTEM_PROMPT
 
+# 预置模型配置
+MODEL_CONFIGS = {
+    "deepseek": {
+        "api_key": "sk-935f9203981c4ccea0cdb58c4f0b5d86",
+        "base_url": "https://api.deepseek.com",
+        "model": "deepseek-v4-pro",
+    },
+    "qwen": {
+        "api_key": "sk-nnrmbvsitmenuyixeywlohhczbwntzprzgivbwligexpssji",
+        "base_url": "https://api.siliconflow.cn/v1",
+        "model": "Qwen/Qwen3-30B-A3B-Thinking-2507",
+    },
+}
+
 class WeekendAgent:
-    def __init__(self, api_key: str, base_url: str = "https://api.deepseek.com"):
-        self.client = OpenAI(api_key=api_key, base_url=base_url)
-        self.model = "deepseek-v4-pro"
+    def __init__(self, model_name: str = "deepseek", api_key: str = None):
+        config = MODEL_CONFIGS.get(model_name)
+        if not config:
+            raise ValueError(f"未知模型: {model_name}，可选: {list(MODEL_CONFIGS.keys())}")
+
+        self.model_name = model_name
+        self.model = config["model"]
+        self.client = OpenAI(
+            api_key=api_key or config["api_key"],
+            base_url=config["base_url"],
+        )
         self.messages = [{"role": "system", "content": SYSTEM_PROMPT}]
 
     def _execute_tool(self, tool_name: str, arguments: dict) -> str:
