@@ -1,0 +1,57 @@
+[
+  {
+    "id": "r001",
+    "name": "海底捞火锅（朝阳大悦城店）",
+    "type": "火锅",
+    "avg_price": 120,
+    "rating": 4.7,
+    "wait_time_min": 45,
+    "available_tables": 2,
+    "address": "朝阳区朝阳北路101号朝阳大悦城5层",
+    "tags": ["火锅", "适合聚餐", "服务好", "有包间"]
+  },
+  {
+    "id": "r002",
+    "name": "巴奴毛肚火锅（三里屯店）",
+    "type": "火锅",
+    "avg_price": 150,
+    "rating": 4.8,
+    "wait_time_min": 30,
+    "available_tables": 0,
+    "address": "朝阳区三里屯路19号",
+    "tags": ["火锅", "毛肚", "适合聚餐"]
+  },
+  {
+    "id": "r003",
+    "name": "湊湊火锅·茶憩（国贸店）",
+    "type": "火锅",
+    "avg_price": 130,
+    "rating": 4.5,
+    "wait_time_min": 15,
+    "available_tables": 5,
+    "address": "朝阳区建国门外大街1号国贸商城B1",
+    "tags": ["火锅", "奶茶", "适合聚餐", "环境好"]
+  },
+  {
+    "id": "r004",
+    "name": "外婆家（大悦城店）",
+    "type": "中餐",
+    "avg_price": 70,
+    "rating": 4.3,
+    "wait_time_min": 20,
+    "available_tables": 3,
+    "address": "朝阳区朝阳北路101号大悦城6层",
+    "tags": ["中餐", "性价比高", "适合家庭"]
+  },
+  {
+    "id": "r005",
+    "name": "蓝蛙（三里屯店）",
+    "type": "西餐",
+    "avg_price": 160,
+    "rating": 4.4,
+    "wait_time_min": 10,
+    "available_tables": 4,
+    "address": "朝阳区三里屯路19号",
+    "tags": ["西餐", "汉堡", "适合朋友聚会", "有酒"]
+  }
+]

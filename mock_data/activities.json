@@ -1,0 +1,67 @@
+[
+  {
+    "id": "a001",
+    "name": "桌游吧·奇妙冒险",
+    "type": "桌游",
+    "duration_hours": 3,
+    "price_per_person": 68,
+    "rating": 4.6,
+    "capacity": 8,
+    "current_available": 4,
+    "address": "朝阳区三里屯SOHO B座地下一层",
+    "tags": ["桌游", "朋友聚会", "室内"],
+    "kid_friendly": false
+  },
+  {
+    "id": "a002",
+    "name": "万达宝贝王（大悦城店）",
+    "type": "亲子乐园",
+    "duration_hours": 2,
+    "price_per_person": 88,
+    "rating": 4.5,
+    "capacity": 30,
+    "current_available": 15,
+    "address": "朝阳区朝阳北路101号大悦城3层",
+    "tags": ["亲子", "室内", "儿童"],
+    "kid_friendly": true
+  },
+  {
+    "id": "a003",
+    "name": "teamLab 无界美术馆",
+    "type": "展览",
+    "duration_hours": 2,
+    "price_per_person": 199,
+    "rating": 4.8,
+    "capacity": 200,
+    "current_available": 50,
+    "address": "朝阳区798艺术区",
+    "tags": ["展览", "拍照", "沉浸式"],
+    "kid_friendly": true
+  },
+  {
+    "id": "a004",
+    "name": "南锣鼓巷 Citywalk",
+    "type": "citywalk",
+    "duration_hours": 2,
+    "price_per_person": 0,
+    "rating": 4.2,
+    "capacity": 999,
+    "current_available": 999,
+    "address": "东城区南锣鼓巷",
+    "tags": ["户外", "小吃", "拍照", "逛街"],
+    "kid_friendly": true
+  },
+  {
+    "id": "a005",
+    "name": "密室逃脱·迷雾庄园",
+    "type": "密室",
+    "duration_hours": 1.5,
+    "price_per_person": 128,
+    "rating": 4.7,
+    "capacity": 6,
+    "current_available": 6,
+    "address": "朝阳区望京SOHO T3",
+    "tags": ["密室", "朋友聚会", "室内", "解谜"],
+    "kid_friendly": false
+  }
+]
